@@ -1,11 +1,31 @@
 ## Hi there, I'm Winzyl Olvido
 
-### Latest projects
+I build desktop apps that make everyday work easier, from drafting in Markdown to reviewing résumés and preparing payroll.
 
-- **Striker Note** — Native Windows Markdown editor with local vaults, tabbed notes, and live preview. [Latest Windows release](https://github.com/wolvido/striker-note/releases/latest)
-- **Payroll Lite** — Windows app for preparing Philippine peso payroll, reviewing attendance, and exporting payslips. [Latest Windows release](https://github.com/wolvido/payroll-lite/releases/latest)
-- **StoryCast MCP** — Local tool that turns a short English story into a WAV with a narrator and distinct character voices. [Setup and usage](https://github.com/wolvido/story-cast-mcp#readme)
-- **Report PDF Studio** — Windows app for preparing PDF reports and reusing saved signatures. [Latest Windows release](https://github.com/wolvido/report-pdf-studio/releases/latest)
+## Recent projects
+
+### Striker Note
+
+**Open a folder of Markdown files and turn it into a writing workspace.** Switch between notes in tabs, link ideas across your vault, and see headings, tables, and attachments in Live Preview. Your notes stay in local files.
+
+[Download for Windows](https://github.com/wolvido/striker-note/releases/latest) · [Project repository](https://github.com/wolvido/striker-note)
+
+### Rolefile
+
+**Go from a stack of résumés to a searchable candidate list.** Preview PDFs, use autofill to pull details from scanned résumés, and find applicants by skill or related role. The Windows app may require activation.
+
+[Windows releases](https://github.com/wolvido/Rolefile-Releases/releases/latest)
+
+### Payroll Lite
+
+**Take a Philippine peso payroll run from attendance review to payslips.** Record hours and overtime, review pay before approval, then pull up the approved run in History to export payslips.
+
+[Download for Windows](https://github.com/wolvido/payroll-lite/releases/latest)
+
+### More recent work
+
+- **StoryCast MCP** turns a short English story into a local audio production with a narrator and distinct character voices. [Setup and examples](https://github.com/wolvido/story-cast-mcp#readme)
+- **Report PDF Studio** prepares PDF report batches and lets you save signatures for reuse. [Windows releases](https://github.com/wolvido/report-pdf-studio/releases/latest)
 
 ###  Software Developer | React & React Native | .NET
 - I’ve been into computers and software since I was a kid. I began coding seriously with C# and .NET in my college years. Over the recent years, I’ve been working professionally with React / React Native on the frontend and .NET on the backend.
