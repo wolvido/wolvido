@@ -6,68 +6,39 @@ I build desktop apps that make everyday work easier, from drafting in Markdown t
 
 ### Striker Note
 
-**Love Obsidian's linked notes? Try a Markdown editor built for speed.** Striker Note is a native Windows app for opening a vault, jumping between notes, and editing in Live Preview. Keep your Markdown in local files and move through it with tabs, quick search, and wikilinks.
+**Love how Obsidian links your notes, but wish your vault felt faster to work in?** Striker Note is a native Windows Markdown editor built for that moment when you have an idea and want to get it down. Open a local folder as a vault, find a note with quick search, and jump between drafts, references, and todos in tabs. Use wikilinks to connect ideas and Live Preview to see tables, images, and equations as you write. If you already keep your notes as Markdown files, start with the folder you have.
 
 [Download for Windows](https://github.com/wolvido/striker-note/releases/latest) · [Project repository](https://github.com/wolvido/striker-note)
 
 ### Rolefile
 
-**Turn a pile of résumés into a candidate list you can actually search.** Open a résumé beside the candidate form, use autofill to pull details even from scans, then find applicants by skill or related role when a position opens up.
+**When the next role opens, find the right résumé without digging through old PDFs.** Open the original résumé beside the intake form and use autofill to pull details from it, including scanned pages. Review the fields, save the candidate, and search by skill or related role when you need to build a shortlist. You can reopen the original résumé when you want to check a detail.
 
 [Windows releases](https://github.com/wolvido/Rolefile-Releases/releases/latest) · [Request an activation key](mailto:olvidowinzyl@gmail.com?subject=Rolefile%20activation)
 
 ### Full Payroll
 
-**Run Philippine payroll when employees work different schedules.** Manage employee records, bring attendance in from Excel, and review the amounts and payslips before approving a run.
+**Bring employees on different schedules through one Philippine payroll workflow.** Keep employee records and pay schedules together, import attendance from Excel, and review the payroll and payslips before approval. The app supports different pay arrangements, including weekly schedules for daily and hourly employees, so you can handle more than one kind of pay run from the same workspace.
 
 [Contact me for access and activation](mailto:olvidowinzyl@gmail.com?subject=Full%20Payroll%20access)
 
 ### Payroll Lite
 
-**Run monthly or twice-monthly payroll without rebuilding a spreadsheet every payday.** Set each employee's salary in pesos, record attendance and overtime, then review the numbers and export payslips.
+**Run monthly or twice-monthly salary payroll without starting a new spreadsheet every payday.** Set employee salaries in pesos and choose a pay schedule once. Each period, record attendance exceptions and overtime, review the amounts, then approve the run. Approved amounts and employee details stay in History, so you can pull up a past run and export its payslips later.
 
 [Download for Windows](https://github.com/wolvido/payroll-lite/releases/latest)
 
 ### StoryCast MCP
 
-**Turn a short story into an audio scene with a cast of voices.** Pick your narrator and let your AI model cast the dialogue. StoryCast renders the narrator and characters into one WAV on your computer.
+**Hear how your story sounds when each character has a voice of their own.** Give your AI model a short English story and choose the narrator. The model works out who's speaking and casts the dialogue using clues about accent, pitch, and pace. StoryCast renders the entire scene into one WAV on your computer, ready to listen back to or drop into an audio project.
 
 [Setup and examples](https://github.com/wolvido/story-cast-mcp#readme)
 
 ### Report PDF Studio
 
-**Prepare a batch of PDF reports without adding the same signature over and over.** Save frequently used signatures, select the one you need in the report editor, and reuse it across future batches.
+**Get a batch of reports ready to send without hunting for the same signature file every time.** Save the signatures you use regularly, then choose the one you need while editing a report. The Signatures tab lets you preview and manage saved signatures between jobs, so they're ready the next time you sit down to prepare a batch.
 
 [Windows releases](https://github.com/wolvido/report-pdf-studio/releases/latest)
-
-### Striker Note
-
-**Open a folder of Markdown files and turn it into a writing workspace.** Switch between notes in tabs, link ideas across your vault, and see headings, tables, and attachments in Live Preview. Your notes stay in local files.
-
-[Download for Windows](https://github.com/wolvido/striker-note/releases/latest) · [Project repository](https://github.com/wolvido/striker-note)
-
-### Rolefile
-
-**Go from a stack of résumés to a searchable candidate list.** Preview PDFs, use autofill to pull details from scanned résumés, and find applicants by skill or related role.
-
-[Windows releases](https://github.com/wolvido/Rolefile-Releases/releases/latest) · [Request an activation key](mailto:olvidowinzyl@gmail.com?subject=Rolefile%20activation)
-
-### Full Payroll
-
-**Run Philippine payroll across multiple pay schedules.** Manage employee records, import attendance from Excel, and review payroll and payslips in one app.
-
-[Contact me for access and activation](mailto:olvidowinzyl@gmail.com?subject=Full%20Payroll%20access)
-
-### Payroll Lite
-
-**Take a Philippine peso payroll run from attendance review to payslips.** Record hours and overtime, review pay before approval, then pull up the approved run in History to export payslips.
-
-[Download for Windows](https://github.com/wolvido/payroll-lite/releases/latest)
-
-### More recent work
-
-- **StoryCast MCP** turns a short English story into a local audio production with a narrator and distinct character voices. [Setup and examples](https://github.com/wolvido/story-cast-mcp#readme)
-- **Report PDF Studio** prepares PDF report batches and lets you save signatures for reuse. [Windows releases](https://github.com/wolvido/report-pdf-studio/releases/latest)
 
 ###  Software Developer | React & React Native | .NET
 - I’ve been into computers and software since I was a kid. I began coding seriously with C# and .NET in my college years. Over the recent years, I’ve been working professionally with React / React Native on the frontend and .NET on the backend.
