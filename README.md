@@ -12,9 +12,15 @@ I build desktop apps that make everyday work easier, from drafting in Markdown t
 
 ### Rolefile
 
-**Go from a stack of résumés to a searchable candidate list.** Preview PDFs, use autofill to pull details from scanned résumés, and find applicants by skill or related role. The Windows app may require activation.
+**Go from a stack of résumés to a searchable candidate list.** Preview PDFs, use autofill to pull details from scanned résumés, and find applicants by skill or related role.
 
-[Windows releases](https://github.com/wolvido/Rolefile-Releases/releases/latest)
+[Windows releases](https://github.com/wolvido/Rolefile-Releases/releases/latest) · [Request an activation key](mailto:olvidowinzyl@gmail.com?subject=Rolefile%20activation)
+
+### Full Payroll
+
+**Run Philippine payroll across multiple pay schedules.** Manage employee records, import attendance from Excel, and review payroll and payslips in one app.
+
+[Contact me for access and activation](mailto:olvidowinzyl@gmail.com?subject=Full%20Payroll%20access)
 
 ### Payroll Lite
 
