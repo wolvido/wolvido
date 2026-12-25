@@ -6,6 +6,42 @@ I build desktop apps that make everyday work easier, from drafting in Markdown t
 
 ### Striker Note
 
+**Love Obsidian's linked notes? Try a Markdown editor built for speed.** Striker Note is a native Windows app for opening a vault, jumping between notes, and editing in Live Preview. Keep your Markdown in local files and move through it with tabs, quick search, and wikilinks.
+
+[Download for Windows](https://github.com/wolvido/striker-note/releases/latest) · [Project repository](https://github.com/wolvido/striker-note)
+
+### Rolefile
+
+**Turn a pile of résumés into a candidate list you can actually search.** Open a résumé beside the candidate form, use autofill to pull details even from scans, then find applicants by skill or related role when a position opens up.
+
+[Windows releases](https://github.com/wolvido/Rolefile-Releases/releases/latest) · [Request an activation key](mailto:olvidowinzyl@gmail.com?subject=Rolefile%20activation)
+
+### Full Payroll
+
+**Run Philippine payroll when employees work different schedules.** Manage employee records, bring attendance in from Excel, and review the amounts and payslips before approving a run.
+
+[Contact me for access and activation](mailto:olvidowinzyl@gmail.com?subject=Full%20Payroll%20access)
+
+### Payroll Lite
+
+**Run monthly or twice-monthly payroll without rebuilding a spreadsheet every payday.** Set each employee's salary in pesos, record attendance and overtime, then review the numbers and export payslips.
+
+[Download for Windows](https://github.com/wolvido/payroll-lite/releases/latest)
+
+### StoryCast MCP
+
+**Turn a short story into an audio scene with a cast of voices.** Pick your narrator and let your AI model cast the dialogue. StoryCast renders the narrator and characters into one WAV on your computer.
+
+[Setup and examples](https://github.com/wolvido/story-cast-mcp#readme)
+
+### Report PDF Studio
+
+**Prepare a batch of PDF reports without adding the same signature over and over.** Save frequently used signatures, select the one you need in the report editor, and reuse it across future batches.
+
+[Windows releases](https://github.com/wolvido/report-pdf-studio/releases/latest)
+
+### Striker Note
+
 **Open a folder of Markdown files and turn it into a writing workspace.** Switch between notes in tabs, link ideas across your vault, and see headings, tables, and attachments in Live Preview. Your notes stay in local files.
 
 [Download for Windows](https://github.com/wolvido/striker-note/releases/latest) · [Project repository](https://github.com/wolvido/striker-note)
