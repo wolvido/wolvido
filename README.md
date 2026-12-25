@@ -10,16 +10,17 @@
 ### 🛠️ Tech Stack:
 - Languages & Frameworks: React, React Native, .NET Core, Entity Framework Core.
 
-### 🚧 Current Endeavors: 
-**Check out what im currently building**
-- Developing a React Native foundation kit from the ground up, built for real-world, production-ready apps. Every decision from architecture to folder structure is aimed at making code scalable, maintainable, and easy for teams to extend.
-- [**FruitFund Tracker**](https://github.com/wolvido/FruitFund-Tracker): What started as a small group of women, including my mother, where each member contributed a fixed monthly amount. At the end of the year, the pooled money was used to bulk buy 12 kinds of fruits for each member to celebrate the Filipino New Year tradition of having 12 fruits. For more information, check out [github.com/wolvido/FruitFund-Tracker](https://github.com/wolvido/FruitFund-Tracker)
+### Latest projects
+
+- **Striker Note** — Native Windows Markdown editor with local vaults, tabbed notes, and live preview. [Latest Windows release](https://github.com/wolvido/striker-note/releases/latest)
+- **Payroll Lite** — Windows app for preparing Philippine peso payroll, reviewing attendance, and exporting payslips. [Latest Windows release](https://github.com/wolvido/payroll-lite/releases/latest)
+- **StoryCast MCP** — Local tool that turns a short English story into a WAV with a narrator and distinct character voices. [Setup and usage](https://github.com/wolvido/story-cast-mcp#readme)
+- **Report PDF Studio** — Windows app for preparing PDF reports and reusing saved signatures. [Latest Windows release](https://github.com/wolvido/report-pdf-studio/releases/latest)
 
 ### 🌱 What I'm Currently Learning:
 - Infrastructure, specifically linux ubuntu.
 
 ### 📫 Let's Connect:
 - LinkedIn: https://www.linkedin.com/in/winzyl-olvido-b93323203/  
-- Portfolio: in progress  
 - Email: olvidowinzyl@gmail.com  
 
