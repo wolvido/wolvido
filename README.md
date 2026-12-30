@@ -20,7 +20,7 @@ I build desktop apps that make everyday work easier, from drafting in Markdown t
 
 **Bring employees on different schedules through one Philippine payroll workflow.** Keep employee records and pay schedules together, import attendance from Excel, and review the payroll and payslips before approval. The app supports different pay arrangements, including weekly schedules for daily and hourly employees, so you can handle more than one kind of pay run from the same workspace.
 
-[Contact me for access and activation](mailto:olvidowinzyl@gmail.com?subject=Full%20Payroll%20access)
+[Download Full Payroll for Windows x64 (ZIP)](https://github.com/wolvido/Payroll-Releases/releases/latest/download/Payroll-win32-x64.zip) · [Request an activation key](mailto:olvidowinzyl@gmail.com?subject=Full%20Payroll%20activation)
 
 ### Payroll Lite
 
